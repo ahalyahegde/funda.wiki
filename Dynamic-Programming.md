@@ -1,4 +1,4 @@
-**What is Dynamic Programming ? **
+## What is Dynamic Programming ?
 
 This technique is similar to divide and conquer, in that a problem is broken down into smaller problems. In divide and conquer, each subproblem has to be solved before its results can be used to solve bigger problems. By contrast, dynamic programming does not compute the solution to an already encountered subproblem. Rather, it uses a remembering technique to avoid the recomputation.
 
